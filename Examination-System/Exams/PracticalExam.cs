@@ -17,6 +17,7 @@ namespace Examination_System.Exams
         public PracticalExam(int Time, int NumberOfQuestions) : base(Time, NumberOfQuestions)
         {
             ExamQuestions = new List<Questions>();
+
         }
 
         public PracticalExam()
